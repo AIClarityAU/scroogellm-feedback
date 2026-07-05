@@ -1,0 +1,16 @@
+name: Feature Request
+description: New capability or improvement
+title: "[feat] "
+labels: ["feat", "inbox"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
